@@ -6,6 +6,7 @@ $(document).ready(function() {
 
     $("#naglowek1").css("color", "red")
 
-    $(".lista").css("background", "orange")
+    $(".lista").css("font-size", "50px")
 })
+
 
